@@ -33,7 +33,7 @@
 
 ## 動作環境
 
-インターネットに接続できるブラウザで `grid_connect.html` を開くだけで使用できます。
+インターネットに接続できるブラウザで `[etrc_ETrallygrid_connect.html](https://github.com/HisatsuguShiine/ETrc/blob/main/etrc_ETrallygrid_connect.html)` を開くだけで使用できます。
 
 | 項目 | 内容 |
 |---|---|
