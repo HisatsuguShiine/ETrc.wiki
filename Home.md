@@ -1,6 +1,6 @@
 # ETラリーゲート座標確認 — 使い方
 
-> `grid_connect.html` を開くだけで使える単体HTMLツールです。5×5の格子上でラリーゲート(赤・青・黄の3本)の座標を入力・確認し、結果をPNG画像として保存できます。
+> [etrc_ETrallygrid_connect.html](https://github.com/HisatsuguShiine/ETrc/blob/main/etrc_ETrallygrid_connect.html) を開くだけで使える単体HTMLツールです。5×5の格子上でラリーゲート(赤・青・黄の3本)の座標を入力・確認し、結果をPNG画像として保存できます。
 
 ---
 
